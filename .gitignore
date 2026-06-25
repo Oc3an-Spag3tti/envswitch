@@ -1,0 +1,26 @@
+# Go
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build
+envswitch
+coverage.out
+
+# Dependencies
+vendor/
+
+# Env files
+.env
+.env.*
+
+# Backups
+.envswitch-backups/
+
+# IDE / OS
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
