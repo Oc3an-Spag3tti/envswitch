@@ -1,6 +1,6 @@
 # envswitch
 
-Simple environment file switcher for Go projects.
+Simple environment file switcher for projects that use `.env.*` variants.
 
 ## Overview
 
@@ -8,7 +8,20 @@ envswitch helps you manage multiple `.env.*` variants in a project by switching 
 
 ## Install
 
-From the project root:
+The recommended installation for this CLI is via Go:
+
+```powershell
+go install github.com/Oc3an-Spag3tti/envswitch/cmd@latest
+```
+
+After installation, make sure your Go bin directory is in `PATH`.
+
+On Windows, this is typically `%USERPROFILE%\go\bin`.
+On Unix-like systems, this is typically `$HOME/go/bin`.
+
+If the command is not found, add that directory to your `PATH`.
+
+Alternatively, you can build locally from source:
 
 ```powershell
 cd /path/to/envswitch
