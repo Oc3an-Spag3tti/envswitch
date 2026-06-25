@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"envswitch/internal/config"
+	"github.com/Oc3an-Spag3tti/envswitch/internal/config"
 )
 
 func writeEnvFile(t *testing.T, dir, name, content string) string {

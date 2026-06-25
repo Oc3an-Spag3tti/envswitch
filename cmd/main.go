@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"envswitch/internal/config"
-	"envswitch/internal/switcher"
-	"envswitch/internal/ui"
+	"github.com/Oc3an-Spag3tti/envswitch/internal/config"
+	"github.com/Oc3an-Spag3tti/envswitch/internal/switcher"
+	"github.com/Oc3an-Spag3tti/envswitch/internal/ui"
 )
 
 const Version = "1.0.0"

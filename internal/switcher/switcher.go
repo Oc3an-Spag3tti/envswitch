@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"envswitch/internal/config"
+	"github.com/Oc3an-Spag3tti/envswitch/internal/config"
 )
 
 // Switcher handles switching between environments
