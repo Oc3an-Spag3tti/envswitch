@@ -1,0 +1,23 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v4
+        with:
+          go-version: '1.22'
+      - name: Build binary
+        run: go build -o envswitch ./cmd
+      - name: Upload binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: envswitch
+          path: envswitch
